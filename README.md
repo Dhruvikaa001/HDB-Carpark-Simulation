@@ -22,9 +22,6 @@ A comprehensive database system for managing HDB carparks, parking passes, vehic
 - Resident vs Non-resident priority system
 - Capacity-based access control
 
-## 📊 Database Schema
-![ER Diagram](ER-Diagram/ER_Diagram.png)
-
 ## 🛠️ Technical Stack
 - **Database**: Microsoft SQL Server
 - **Design Tool**: diagrams.net
